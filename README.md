@@ -16,7 +16,7 @@ This is a web app that helps you practice technical interviews. It uses AI to as
 
 ## How to Run
 1. Clone this repo:  
-git clone https://github.com/harikakv03/ai-interview-assistant.git
+git clone https://github.com/harikakv03/ai-assistant-project.git
 
 Copy code
 
@@ -36,7 +36,7 @@ npm start
 Copy code
 
 ## GitHub
-[Check out the code](https://github.com/harikakv03/ai-interview-assistant)
+[Check out the code](https://github.com/harikakv03/ai-assistant-project)
 
 
 
