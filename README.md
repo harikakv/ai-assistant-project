@@ -1,4 +1,4 @@
-# AI Interview Assistant
+# GEN AI Interview Assistant
 
 ## About
 This is a web app that helps you practice technical interviews. It uses AI to ask questions and give instant feedback so you can improve your skills quickly.
