@@ -1,4 +1,4 @@
-# GenAI Interview Assistant
+# AI Interview Assistant
 
 ## About
 This is a web app that helps you practice technical interviews. It uses AI to ask questions and give instant feedback so you can improve your skills quickly.
@@ -16,9 +16,8 @@ This is a web app that helps you practice technical interviews. It uses AI to as
 
 ## How to Run
 1. Clone this repo:  
-git clone https://github.com/harikakv03/genai-interview-assistant.git
+git clone https://github.com/harikakv03/ai-interview-assistant.git
 
-markdown
 Copy code
 
 2. Install backend packages:  
@@ -26,7 +25,6 @@ cd backend
 pip install -r requirements.txt
 python manage.py runserver
 
-arduino
 Copy code
 
 3. Install frontend packages and run:  
@@ -34,16 +32,12 @@ cd frontend
 npm install
 npm start
 
-bash
+
 Copy code
 
 ## GitHub
-[Check out the code](https://github.com/harikakv03/genai-interview-assistant)
+[Check out the code](https://github.com/harikakv03/ai-interview-assistant)
 
 
 
-bash
-Copy code
 
-## GitHub
-[Check out the code](https://github.com/harikakv03/smart-study-planner)
